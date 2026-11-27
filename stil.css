@@ -1,0 +1,15 @@
+:root { --natt: #121c42; --natt2: #1d2a5c; --guld: #e9c46a; --sno: #f6f4ef; --text: #22253a; --rod: #b3202e; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif; color: var(--text); background: var(--sno); }
+header { background: linear-gradient(180deg, var(--natt), var(--natt2)); color: var(--sno); padding: 48px 20px 40px; text-align: center; }
+header h1 { margin: 0; font-size: 2.1rem; color: var(--guld); letter-spacing: .01em; }
+header p { margin: 8px 0 0; opacity: .85; }
+nav { margin-top: 18px; }
+nav a { color: var(--sno); margin: 0 10px; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); }
+nav a[aria-current] { color: var(--guld); border-color: var(--guld); }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h2 { color: var(--natt); margin-top: 2em; font-size: 1.3rem; }
+a { color: var(--rod); }
+ul { padding-left: 1.2em; }
+.kort { background: #fff; border-radius: 14px; padding: 18px 22px; box-shadow: 0 1px 3px rgba(18,28,66,.08); }
+footer { text-align: center; color: #777; font-size: .85rem; padding: 0 20px 40px; }
